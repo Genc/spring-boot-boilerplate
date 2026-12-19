@@ -3,7 +3,7 @@
  
 ## Technologies 
 
-- Spring Boot (v4.2.0)
+- Spring Boot (v4.2.1)
 - Spring Data JPA
 - Spring Validation
 - Spring Security + JWT Token
